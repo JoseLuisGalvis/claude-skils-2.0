@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <title>Claude Skills 2.0 — Ciclo Completo</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div
+      class="container-fluid px-3 px-md-4"
+      style="max-width: 900px; margin: 0 auto"
+    >
+      <!-- HEADER -->
+      <div class="site-header">
+        <h1>Claude Skills 2.0 — Ciclo Completo</h1>
+        <div class="sub">
+          // incluyendo el archivo .skill · cómo descargarlo · cómo reutilizarlo
+        </div>
+      </div>
+
+      <!-- TL;DR -->
+      <div class="tldr-box mb-4">
+        <div class="tldr-label">TL;DR — Lo que nadie te explicó</div>
+        <div class="row g-2">
+          <div class="col-12 col-sm-6">
+            <div class="tldr-item c-green">
+              <div class="q">¿Quién puede usarlo?</div>
+              <div class="a">
+                ✅ Todos — plan Gratis y Pago. Las Skills funcionan en ambos.
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="tldr-item c-cyan">
+              <div class="q">¿Tenés acceso al archivo .skill?</div>
+              <div class="a">
+                ⬇️ Solo si lo descargás. Vive en el servidor, no en tu PC.
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="tldr-item c-orange">
+              <div class="q">¿Para qué lo usás?</div>
+              <div class="a">
+                🎯 Para reproducir calidad profesional en sesiones futuras.
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="tldr-item c-yellow">
+              <div class="q">¿Necesitás saber programar?</div>
+              <div class="a">
+                🙅 No. Solo escribís en el chat. Las Skills se activan solas.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DOS ENTREGABLES -->
+      <div class="sec-label">// qué obtenés en cada sesión</div>
+      <div class="row g-3 mb-4">
+        <div class="col-12 col-md-6">
+          <div class="track-card" style="border-color: var(--green)">
+            <h3 style="color: var(--green)">📄 El Entregable</h3>
+            <div class="track-sub">lo que pediste · uso inmediato</div>
+            <div class="track-item">
+              <span>✅</span
+              ><span
+                ><strong>Qué es</strong>El archivo final: Word, PPT, Excel, PDF,
+                código</span
+              >
+            </div>
+            <div class="track-item">
+              <span>🎯</span
+              ><span
+                ><strong>Para qué</strong>Usar, imprimir, enviar, presentar
+                hoy</span
+              >
+            </div>
+            <div class="track-item">
+              <span>⏱️</span
+              ><span
+                ><strong>Vida útil</strong>Permanente — lo guardás en tu
+                PC</span
+              >
+            </div>
+            <div class="track-item">
+              <span>🔁</span
+              ><span
+                ><strong>¿Reutilizable?</strong>El contenido sí, pero no la
+                lógica</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="track-card" style="border-color: var(--pink)">
+            <h3 style="color: var(--pink)">🧩 El archivo .skill</h3>
+            <div class="track-sub">la receta · uso futuro</div>
+            <div class="track-item">
+              <span>📖</span
+              ><span
+                ><strong>Qué es</strong>Las instrucciones que Claude siguió para
+                producir el entregable</span
+              >
+            </div>
+            <div class="track-item">
+              <span>🎯</span
+              ><span
+                ><strong>Para qué</strong>Reproducir el mismo resultado en
+                sesiones futuras</span
+              >
+            </div>
+            <div class="track-item">
+              <span>⏱️</span
+              ><span
+                ><strong>Vida útil</strong>Permanente — descargable y
+                re-instalable</span
+              >
+            </div>
+            <div class="track-item">
+              <span>🔁</span
+              ><span
+                ><strong>¿Reutilizable?</strong>Sí — ese es exactamente su
+                propósito</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLAN COMPARISON -->
+      <div class="sec-label">// plan gratis vs pago — ¿qué cambia?</div>
+      <div class="row g-3 mb-4">
+        <div class="col-12 col-md-6">
+          <div class="plan-card">
+            <span class="plan-badge badge-free">Gratis</span>
+            <h3>Claude.ai Free</h3>
+            <div class="plan-row">
+              <span>✅</span
+              ><span
+                ><strong>Skills activadas</strong> — igual que el plan
+                pago</span
+              >
+            </div>
+            <div class="plan-row">
+              <span>✅</span
+              ><span
+                ><strong>Entregables descargables</strong> — Word, PDF, PPT,
+                Excel</span
+              >
+            </div>
+            <div class="plan-row">
+              <span>⚠️</span
+              ><span><strong>Límite de mensajes</strong> por día</span>
+            </div>
+            <div class="plan-row">
+              <span>⚠️</span
+              ><span>Modelo menos potente en tareas complejas</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="plan-card paid">
+            <span class="plan-badge badge-paid">Pro / Team</span>
+            <h3>Claude.ai Pago</h3>
+            <div class="plan-row">
+              <span>✅</span
+              ><span><strong>Todo lo del plan Gratis</strong></span>
+            </div>
+            <div class="plan-row">
+              <span>✅</span
+              ><span><strong>Sin límite de mensajes</strong></span>
+            </div>
+            <div class="plan-row">
+              <span>✅</span
+              ><span
+                ><strong>Modelo más potente</strong> — resultados más
+                complejos</span
+              >
+            </div>
+            <div class="plan-row">
+              <span>✅</span><span>Documentos grandes sin problemas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WORKFLOW -->
+      <div class="sec-label">// workflow paso a paso</div>
+
+      <!-- PASO 1 -->
+      <div class="wf-row">
+        <div class="spine">
+          <div
+            class="dot"
+            style="background: var(--cyan); box-shadow: 0 0 8px var(--cyan)"
+          ></div>
+          <div class="vline"></div>
+        </div>
+        <div class="wf-card">
+          <h4>🖥️ Paso 1 — Abrís claude.ai y hacés tu pedido</h4>
+          <p>
+            Escribís lo que necesitás. Claude detecta la skill adecuada y
+            ejecuta. <strong>Nada se instala en tu PC.</strong>
+          </p>
+          <div class="correction mt-2">
+            <div class="clabel">CORRECCIÓN IMPORTANTE:</div>
+            <div class="wrong">
+              ✗ Las carpetas /mnt/skills/ NO están en tu PC
+            </div>
+            <div class="right">
+              ✓ Están en un servidor de Anthropic en la nube
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASO 2 -->
+      <div class="wf-row">
+        <div class="spine">
+          <div
+            class="dot"
+            style="background: var(--indigo); box-shadow: 0 0 8px var(--indigo)"
+          ></div>
+          <div class="vline"></div>
+        </div>
+        <div class="wf-card">
+          <h4>☁️ Paso 2 — Anthropic levanta un contenedor temporal</h4>
+          <p>Solo para vos, solo por esa sesión. Ahí viven las carpetas:</p>
+          <div class="cloud-diagram">
+            <div class="cd-flow">
+              <div class="cd-box cd-pc">
+                Tu PC<br /><small>solo navegador</small>
+              </div>
+              <span class="cd-arr">→</span>
+              <div class="cd-box cd-web">
+                claude.ai<br /><small>interfaz web</small>
+              </div>
+              <span class="cd-arr">→</span>
+              <div class="cd-box cd-cont">
+                Contenedor Linux<br /><small>☁️ nube Anthropic</small>
+              </div>
+            </div>
+            <div class="cd-tree">
+              <span class="dir">/mnt/skills/</span>&nbsp;<span class="comm"
+                >← Skills de Anthropic</span
+              ><br />
+              &nbsp;&nbsp;├── <span class="file">docx/SKILL.md</span>&nbsp;<span
+                class="comm"
+                >← Word</span
+              ><br />
+              &nbsp;&nbsp;├── <span class="file">pptx/SKILL.md</span>&nbsp;<span
+                class="comm"
+                >← PowerPoint</span
+              ><br />
+              &nbsp;&nbsp;├──
+              <span class="file">pdf/SKILL.md</span>&nbsp;&nbsp;<span
+                class="comm"
+                >← PDF</span
+              ><br />
+              &nbsp;&nbsp;└── <span class="file">xlsx/SKILL.md</span>&nbsp;<span
+                class="comm"
+                >← Excel</span
+              ><br />
+              <br />
+              <span class="dir">/mnt/user-data/outputs/</span><br />
+              <span class="comm">&nbsp;&nbsp;← tus archivos descargables</span
+              ><br />
+              <br />
+              <span class="warn">⚠ Al cerrar la sesión, todo se destruye.</span
+              ><br />
+              <span class="warn">⚠ Descargá tus archivos antes de cerrar.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASO 3 -->
+      <div class="wf-row">
+        <div class="spine">
+          <div
+            class="dot"
+            style="background: var(--orange); box-shadow: 0 0 8px var(--orange)"
+          ></div>
+          <div class="vline"></div>
+        </div>
+        <div class="wf-card">
+          <h4>💬 Paso 3 — Escribís tu pedido</h4>
+          <p>Claude detecta automáticamente qué skill usar:</p>
+          <div class="act-flow">
+            <div class="act-box">📝 Tu mensaje</div>
+            <span class="act-arr">→</span>
+            <div class="act-box">🔍 Lee skills</div>
+            <span class="act-arr">→</span>
+            <div class="act-box">🎯 Elige</div>
+            <span class="act-arr">→</span>
+            <div class="act-box">📖 Lee SKILL.md</div>
+            <span class="act-arr">→</span>
+            <div class="act-box">⚡ Ejecuta</div>
+          </div>
+          <div class="ex">
+            <div class="trigger">"Creame un informe en Word sobre ventas"</div>
+            <div class="chain">
+              → detecta "Word" → lee docx/SKILL.md → genera .docx
+            </div>
+          </div>
+          <div class="ex">
+            <div class="trigger">"Armame una presentación de 10 slides"</div>
+            <div class="chain">
+              → detecta "presentación" → lee pptx/SKILL.md → genera .pptx
+            </div>
+          </div>
+          <div class="ex">
+            <div class="trigger">"Quiero una skill para analizar facturas"</div>
+            <div class="chain">
+              → detecta "crear skill" → lee skill-creator/SKILL.md → te guía
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASO 4 — EL QUE FALTABA -->
+      <div class="wf-row">
+        <div class="spine">
+          <div
+            class="dot"
+            style="background: var(--pink); box-shadow: 0 0 8px var(--pink)"
+          ></div>
+          <div class="vline"></div>
+        </div>
+        <div class="wf-card" style="border-color: var(--pink)">
+          <h4>
+            🧩 Paso 4 — Descargás el archivo .skill
+            <span
+              style="
+                font-size: 0.72rem;
+                color: var(--pink);
+                font-family: &quot;Space Mono&quot;, monospace;
+              "
+              >(el paso que nadie te contó)</span
+            >
+          </h4>
+          <p>Al terminar la sesión, pedile a Claude que lo empaquete.</p>
+          <div class="skill-explainer">
+            <div class="se-title">¿Qué es exactamente un .skill?</div>
+            <div class="row g-2">
+              <div class="col-12 col-sm-6">
+                <div class="se-item">
+                  <div class="se-q">¿Qué contiene?</div>
+                  <div class="se-a">
+                    Las instrucciones, scripts y contexto que Claude necesita
+                    para repetir la tarea.
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="se-item">
+                  <div class="se-q">¿Qué tamaño tiene?</div>
+                  <div class="se-a">
+                    Liviano — es texto plano. Fácil de guardar y compartir.
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="se-item">
+                  <div class="se-q">¿Quién puede usarlo?</div>
+                  <div class="se-a">
+                    Vos en sesiones futuras, o cualquier persona a quien se lo
+                    compartás.
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="se-item">
+                  <div class="se-q">¿Se puede editar?</div>
+                  <div class="se-a">
+                    Sí — es texto plano. Podés abrirlo y mejorarlo cuando
+                    quieras.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3">
+            <div class="dl-step">
+              <span class="dl-num">01</span>
+              <div class="dl-content">
+                <strong>Le pedís a Claude que empaquete</strong
+                ><span>"Empaquetá la skill como archivo descargable"</span>
+              </div>
+            </div>
+            <div class="dl-step">
+              <span class="dl-num">02</span>
+              <div class="dl-content">
+                <strong>Claude genera el archivo</strong
+                ><span>→ aparece mi-skill.skill en outputs/</span>
+              </div>
+            </div>
+            <div class="dl-step">
+              <span class="dl-num">03</span>
+              <div class="dl-content">
+                <strong>Botón de descarga en el chat</strong
+                ><span>Igual que cualquier otro entregable</span>
+              </div>
+            </div>
+            <div class="dl-step">
+              <span class="dl-num">04</span>
+              <div class="dl-content">
+                <strong>Lo guardás en tu PC</strong
+                ><span>C:\mis-skills\2026-03-11_arquitecto-senior.skill</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASO 5 -->
+      <div class="wf-row">
+        <div class="spine">
+          <div
+            class="dot"
+            style="background: var(--green); box-shadow: 0 0 8px var(--green)"
+          ></div>
+          <div class="vline"></div>
+        </div>
+        <div class="wf-card">
+          <h4>📦 Paso 5 — Descargás el entregable</h4>
+          <p>El archivo final aparece en el chat. Lo descargás a tu PC.</p>
+          <div class="row g-2 mt-1">
+            <div class="col-4">
+              <div class="out-item">
+                <div class="oi-icon">📄</div>
+                <div class="oi-name">Documento</div>
+                <div class="oi-ext">.docx</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="out-item">
+                <div class="oi-icon">📊</div>
+                <div class="oi-name">Presentación</div>
+                <div class="oi-ext">.pptx</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="out-item">
+                <div class="oi-icon">📈</div>
+                <div class="oi-name">Planilla</div>
+                <div class="oi-ext">.xlsx</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="out-item">
+                <div class="oi-icon">📋</div>
+                <div class="oi-name">PDF</div>
+                <div class="oi-ext">.pdf</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="out-item">
+                <div class="oi-icon">🧩</div>
+                <div class="oi-name">Tu Skill</div>
+                <div class="oi-ext">.skill</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="out-item">
+                <div class="oi-icon">💻</div>
+                <div class="oi-name">Código</div>
+                <div class="oi-ext">.py .js</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASO 6 — REUTILIZAR -->
+      <div class="wf-row">
+        <div class="spine">
+          <div
+            class="dot"
+            style="background: var(--yellow); box-shadow: 0 0 8px var(--yellow)"
+          ></div>
+        </div>
+        <div class="wf-card" style="border-color: var(--green)">
+          <h4>🔁 Paso 6 — Reutilizás la skill</h4>
+          <p>
+            Próxima sesión: subís el <code>.skill</code> → Claude retoma
+            exactamente ese nivel.
+          </p>
+          <div class="reuse-box">
+            <div class="rc-title">El ciclo completo</div>
+            <div class="rc-flow">
+              <div class="rc-box">
+                <div class="rb-top">sesión 1</div>
+                <div class="rb-main">📝 Pedido</div>
+              </div>
+              <span class="rc-arr">→</span>
+              <div class="rc-box">
+                <div class="rb-top">sesión 1</div>
+                <div class="rb-main">📄 Entregable</div>
+              </div>
+              <span class="rc-arr">→</span>
+              <div class="rc-box" style="border-color: var(--pink)">
+                <div class="rb-top">sesión 1</div>
+                <div class="rb-main">🧩 .skill</div>
+              </div>
+              <span class="rc-arr">→</span>
+              <div class="rc-box">
+                <div class="rb-top">tu PC</div>
+                <div class="rb-main">💾 Guardado</div>
+              </div>
+              <span class="rc-arr">→</span>
+              <div class="rc-box" style="border-color: var(--yellow)">
+                <div class="rb-top">sesión 2+</div>
+                <div class="rb-main">🔁 Reinstalás</div>
+              </div>
+              <span class="rc-arr">→</span>
+              <div class="rc-box" style="border-color: var(--green)">
+                <div class="rb-top">sesión 2+</div>
+                <div class="rb-main">⚡ Mismo nivel</div>
+              </div>
+            </div>
+            <div class="rc-scenario">
+              <strong>🔁 Reutilización propia</strong
+              ><span
+                >Subís el .skill → Claude ya sabe cómo hacerlo sin repetir
+                instrucciones.</span
+              >
+            </div>
+            <div class="rc-scenario">
+              <strong>👥 Compartir con tu equipo</strong
+              ><span
+                >Le mandás el .skill a un colega → mismo nivel de calidad sin
+                construir nada.</span
+              >
+            </div>
+            <div class="rc-scenario">
+              <strong>✏️ Mejorar con el tiempo</strong
+              ><span
+                >Abrís el .skill en cualquier editor → lo ajustás → la próxima
+                versión es mejor.</span
+              >
+            </div>
+          </div>
+          <div class="warn-note mt-2">
+            ⚡ Para instalar: subís el archivo al chat → "instalá esta skill" →
+            listo.
+          </div>
+        </div>
+      </div>
+
+      <!-- INSIGHT FINAL -->
+      <div class="insight my-4">
+        <p>
+          <strong>La analogía perfecta:</strong><br />
+          El entregable es la torta que comés hoy.<br />
+          El <strong>.skill</strong> es la receta escrita que guardás para hacer
+          la misma torta mañana — o dársela a alguien para que la haga igual de
+          bien.
+        </p>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
